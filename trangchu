@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ẩm thực Việt Nam</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* HEADER */
+        header {
+            background-image: url("background.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        /* MENU NGANG */
+        .menu {
+            display: flex;
+            width: 100%;
+            background-color: #b71c1c;
+        }
+
+        .menu-item {
+            position: relative;
+            flex: 1;
+            text-align: center;
+        }
+
+        .menu-item > a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 20px 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .menu-item > a:hover {
+            background-color: #d32f2f;
+        }
+
+        /* DROPDOWN */
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: #fbe9e7;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .dropdown a {
+            display: block;
+            padding: 12px;
+            color: #b71c1c;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .dropdown a:hover {
+            background-color: #ffcdd2;
+        }
+
+        .menu-item:hover .dropdown {
+            display: block;
+        }
+
+        /* NỘI DUNG */
+        .content {
+            padding: 40px;
+            background-color: white;
+            line-height: 1.8;
+        }
+
+        .content h2 {
+            text-align: center;
+            color: #b71c1c;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #b71c1c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    ẨM THỰC VIỆT NAM
+</header>
+
+<!-- MENU -->
+<div class="menu">
+
+    <!-- CÁC MÓN ẨM THỰC -->
+    <div class="menu-item">
+        <a href="#">🍜 Các món ẩm thực</a>
+        <div class="dropdown">
+            <a href="phohanoigt.html">Phở Hà Nội</a>
+			<a href="miquanggt.html">Mì Quảng</a>
+        </div>
+    </div>
+
+    <!-- CÁCH NẤU -->
+    <div class="menu-item">
+        <a href="#">🍳 Cách nấu</a>
+        <div class="dropdown">
+            <a href="cachnaupho.html">Cách nấu phở Hà Nội</a>
+            <a href="cachnaumi.html">Cách nấu mì Quảng</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- NỘI DUNG GIỮA -->
+<div class="content">
+    <h2>Sơ lược về Ẩm thực Việt Nam</h2>
+
+    <p>
+        Ẩm thực Việt Nam là một phần không thể thiếu trong đời sống văn hóa
+        của người Việt. Qua từng món ăn, người ta có thể cảm nhận được
+        truyền thống, phong tục tập quán và sự gắn bó giữa con người với
+        thiên nhiên.
+    </p>
+
+    <p>
+        Một đặc trưng nổi bật của ẩm thực Việt Nam là sự hài hòa trong hương vị.
+        Các món ăn thường kết hợp khéo léo giữa vị chua, cay, mặn, ngọt,
+        tạo nên cảm giác dễ ăn và phù hợp với nhiều đối tượng.
+        Nguyên liệu sử dụng chủ yếu là các sản phẩm tươi sống,
+        giàu giá trị dinh dưỡng.
+    </p>
+
+    <p>
+        Bên cạnh đó, mỗi vùng miền trên đất nước Việt Nam lại mang một
+        phong cách ẩm thực riêng biệt. Chính sự đa dạng ấy đã tạo nên
+        một nền ẩm thực phong phú, hấp dẫn và được bạn bè quốc tế đánh giá cao.
+    </p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 – Trang giới thiệu Ẩm thực Việt Nam
+</footer>
+
+</body>
+</html>

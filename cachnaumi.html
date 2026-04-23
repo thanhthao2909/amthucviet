@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ẩm thực Việt Nam</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* HEADER */
+        header {
+            background-image: url("background.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        /* MENU NGANG */
+        .menu {
+            display: flex;
+            width: 100%;
+            background-color: #b71c1c;
+        }
+
+        .menu-item {
+            position: relative;
+            flex: 1;
+            text-align: center;
+        }
+
+        .menu-item > a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 20px 0;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .menu-item > a:hover {
+            background-color: #d32f2f;
+        }
+
+        /* DROPDOWN */
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: #fbe9e7;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .dropdown a {
+            display: block;
+            padding: 12px;
+            color: #b71c1c;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .dropdown a:hover {
+            background-color: #ffcdd2;
+        }
+
+        .menu-item:hover .dropdown {
+            display: block;
+        }
+
+        /* NỘI DUNG */
+        .content {
+            padding: 40px;
+            background-color: white;
+            line-height: 1.8;
+        }
+
+        .content h2 {
+            text-align: center;
+            color: #b71c1c;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #b71c1c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    ẨM THỰC VIỆT NAM
+</header>
+
+<!-- MENU -->
+<div class="menu">
+
+    <!-- CÁC MÓN ẨM THỰC -->
+<div class="menu-item">
+        <a href="#">🍜 Các món ẩm thực</a>
+        <div class="dropdown">
+            <a href="phohanoigt.html">Phở Hà Nội</a>
+			<a href="miquanggt.html">Mì Quảng</a>
+        </div>
+    </div>
+
+    <!-- CÁCH NẤU -->
+    <div class="menu-item">
+        <a href="#">🍳 Cách nấu</a>
+        <div class="dropdown">
+            <a href="cachnaupho.html">Cách nấu phở Hà Nội</a>
+            <a href="cachnaumi.html">Cách nấu mì Quảng</a>
+        </div>
+    </div>
+</div>
+
+<!-- NỘI DUNG GIỮA -->
+<div class="content">
+      <h2>CÁCH NẤU MÌ QUẢNG</h2>
+
+<p>
+    Mì Quảng là món ăn đặc trưng của vùng Quảng Nam – Đà Nẵng,
+    nổi bật với sợi mì dẹt, nước dùng đậm đà và cách ăn rất riêng.
+    Để nấu được tô mì Quảng ngon, cần chú ý đến khâu nấu nước nhân
+    và chuẩn bị rau ăn kèm.
+</p>
+
+<h3>1. Nguyên liệu</h3>
+<ul>
+    <li>Sợi mì Quảng</li>
+    <li>Tôm tươi</li>
+    <li>Thịt gà hoặc thịt heo</li>
+    <li>Trứng cút</li>
+    <li>Hành tím, tỏi</li>
+    <li>Đậu phộng rang</li>
+    <li>Bánh tráng nướng</li>
+    <li>Gia vị: muối, nước mắm, tiêu, nghệ</li>
+    <li>Rau sống: xà lách, rau húng, bắp chuối, giá đỗ</li>
+</ul>
+
+<h3>2. Sơ chế nguyên liệu</h3>
+<p>
+    Tôm rửa sạch, bóc vỏ. Thịt gà hoặc thịt heo rửa sạch,
+    cắt miếng vừa ăn. Hành tím, tỏi băm nhỏ.
+    Rau sống nhặt và rửa sạch, để ráo nước.
+</p>
+
+<h3>3. Nấu nhân mì Quảng</h3>
+<p>
+    Phi thơm hành tím và tỏi với dầu ăn, cho thịt vào xào săn,
+    sau đó cho tôm vào đảo đều. Nêm gia vị vừa ăn,
+    thêm một ít bột nghệ để tạo màu vàng đặc trưng.
+    Đổ nước xâm xấp và nấu nhỏ lửa cho nhân thấm đều.
+</p>
+
+<h3>4. Trình bày và thưởng thức</h3>
+<p>
+    Trụng sợi mì Quảng qua nước sôi, cho vào tô,
+    xếp nhân tôm thịt và trứng cút lên trên.
+    Chan một ít nước nhân, rắc đậu phộng rang,
+    thêm rau sống và bẻ bánh tráng nướng ăn kèm.
+    Mì Quảng ngon nhất khi ăn nóng và trộn đều trước khi thưởng thức.
+</p>
+<p>
+    <a href="trangchu.html">Về trang chủ</a>
+</p>
+    <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mRYABUuK6RE?si=cTuS2jQ1WdkO0Qkb&amp;start=9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<footer>
+    © 2026 – Trang giới thiệu Ẩm thực Việt Nam
+</footer>
+
+</body>
+</html>
